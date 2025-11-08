@@ -1,0 +1,23 @@
+h1 {
+	font-family: 'Ariel Narrow', Ariel, sans-serif;
+	text-align: center;
+}
+
+footer {
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+    }
+
+.fa-font-awesome, .fa-facebook, .fa-x-twitter, .fa-instagram, .fa-tiktok, .fa-youtube {
+        font-size: 25px;
+        color: white;
+        /*shorthand: top right bottom left*/
+        margin: 0 10px 0 10px;
+    }
+
+.fa-font-awesome:hover, .fa-facebook:hover, .fa-x-twitter:hover, .fa-instagram:hover, .fa-tiktok:hover, .fa-youtube:hover {
+        color: gray;
+    }
